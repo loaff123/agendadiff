@@ -2,6 +2,8 @@
 
 对比两份 `.ics` 日历导出文件，区分“从导出中消失”和“明确取消”。适合日历集成开发者、课表维护者，以及迁移前后的检查。
 
+**[在线对比两份示例日历](https://loaff123.github.io/agendadiff/)** · [English](README.md)
+
 ## 使用
 
 直接用现代浏览器打开 `dist/AgendaDiff-Offline.html`。无需服务器、账号或联网。页面先显示虚构示例；选择两份本地 UTF-8 `.ics` 文件，或粘贴文本，再点击 Compare calendars。

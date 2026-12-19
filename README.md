@@ -8,6 +8,8 @@ A small, inspectable iCalendar comparison tool for calendar-integration develope
 
 ## Try it
 
+**[Compare the sample calendars](https://loaff123.github.io/agendadiff/)** or open two `.ics` files in your browser.
+
 Open `dist/AgendaDiff-Offline.html` directly in a modern browser. No server, account, installation or network connection is required. A synthetic example is loaded immediately. Replace either side with local UTF-8 `.ics` files or pasted text, then choose **Compare calendars**.
 
 The UI includes change filters, title/UID search, metadata inspection, raw source evidence, and free local JSON/HTML downloads. Reports contain calendar data; review them before sharing. “Local processing” describes this application's handling of your file contents; a hosting provider can still receive ordinary page-access information.
